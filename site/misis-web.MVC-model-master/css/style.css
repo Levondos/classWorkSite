@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: radial-gradient(circle at top, #dff6ff 0, #eef7fb 32%, #c7e8f5 100%);
+}
+
+.container {
+  width: min(640px, calc(100% - 32px));
+  margin: 80px auto;
+}
+
+.login {
+  width: min(420px, 100%);
+  margin: 0 auto;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(16, 65, 92, 0.18);
+}
+
+.login h1 {
+  margin: 0 0 24px;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.login h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.login p {
+  margin: 16px 0 0;
+}
+
+.login input[type="text"],
+.login input[type="password"] {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  color: #172033;
+  background: #f8fbfd;
+  border: 1px solid #d6e5ec;
+  border-radius: 12px;
+  outline: none;
+  font: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.login input[type="text"]:focus,
+.login input[type="password"]:focus {
+  background: #ffffff;
+  border-color: #42a8d8;
+  box-shadow: 0 0 0 4px rgba(66, 168, 216, 0.18);
+}
+
+.login input[type="submit"] {
+  width: 100%;
+  height: 44px;
+  padding: 0 18px;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  background: linear-gradient(135deg, #169bd5, #0d75b7);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(13, 117, 183, 0.25);
+}
+
+.login input[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+.submit {
+  margin-top: 24px;
+}
+
+.login-help {
+  margin: 20px 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-help a {
+  color: #0d5f93;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.login-help a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  margin-top: 16px;
+  padding: 12px 14px;
+  color: #8a1f11;
+  background: #fff0ec;
+  border: 1px solid #ffd0c4;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+#loginHint,
+#passwordHint,
+#nameHint {
+  color: #4a6475;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.profile-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.profile-card td {
+  padding: 12px 0;
+  border-bottom: 1px solid #edf2f5;
+  vertical-align: top;
+}
+
+.profile-card tr:last-child td {
+  border-bottom: none;
+}
+
+.profile-card td:first-child {
+  width: 55%;
+  color: #50677a;
+}
