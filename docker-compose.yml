@@ -16,7 +16,7 @@ services:
       - ./output:/var/www/html/output
 
   db:
-    image: postgres:16
+    image: dockerhub.timeweb.cloud/library/postgres:16
     environment:
       POSTGRES_DB: project_output
       POSTGRES_USER: postgres
