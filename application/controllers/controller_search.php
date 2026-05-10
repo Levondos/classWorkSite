@@ -34,7 +34,6 @@ class Controller_Search extends Controller
 
             if (!empty($title) && !empty($content)) {
                 $this->model->add_document($title, $content);
-                // После добавления перенаправляем пользователя на страницу поиска
                 header('Location: /search/add');
                 exit;
             } else {
