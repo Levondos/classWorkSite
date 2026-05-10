@@ -29,4 +29,14 @@ class Model_Search extends Model
 
         return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
+
+    public function add_document($title, $content)
+    {
+        $sql = "INSERT INTO documents (title, content) VALUES (:title, :content)";
+        $stmt = $this->db->prepare($sql);
+        return $stmt->execute([
+            'title' => $title,
+            'content' => $content
+        ]);
+    }
 }

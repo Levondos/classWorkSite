@@ -21,8 +21,9 @@
     </div>
 
     <div class="login-help">
-        <a href="/search">Перейти к поиску документов</a> | 
-        <a href="/users/logout">Выйти</a>
+        <br> <a href="/search">Перейти к поиску документов</a> </br>
+        <br> <a href="/search/add">Добавить документ</a>       </br>
+        <br> <a href="/users/logout">Выйти</a>                 </br>
     </div>
 </section>
 <link rel="stylesheet" href="/css/style.css">
