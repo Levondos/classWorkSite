@@ -21,6 +21,7 @@
     </div>
 
     <div class="login-help">
+        <a href="/search">Перейти к поиску документов</a> | 
         <a href="/users/logout">Выйти</a>
     </div>
 </section>
